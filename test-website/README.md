@@ -1,5 +1,16 @@
-# Test Website
+# DemoBank (application under test)
 
-This is the hosted target application for the hackathon. The organizers provide its running URL. It uses synthetic records and has no connection to real financial systems.
+DemoBank is a small fictional banking dashboard: enter a demo session, view checking and savings accounts,
+browse and filter transaction history, transfer money between your own accounts, and view a profile. All
+records are synthetic and it never connects to a real bank or payment network.
 
-The application source is organized into `backend/`, `frontend/`, and `database/` subdirectories. Read [`PRD.md`](PRD.md) as the expected user-facing behavior. The site contains intentional defects; discover and substantiate them from the specification and observed behavior. The source/API contract and defect manifest are organizer build materials and are not part of the participant repository.
+It is the target that the [QA agent](../agent/README.md) audits. The app **contains intentional defects**,
+so a successful click is not proof that a requirement passed.
+
+| | |
+|---|---|
+| [`PRD.md`](PRD.md) | The specification: the expected user-facing behaviour the agent tests against. |
+| [`LOCAL_SETUP.md`](LOCAL_SETUP.md) | Run the whole app locally (database, API, frontend). |
+| [`frontend/`](frontend/) | React + TypeScript + Vite UI. |
+| [`backend/`](backend/) | FastAPI service. |
+| [`database/`](database/) | PostgreSQL schema and deterministic seed data (`make reset` restores it). |

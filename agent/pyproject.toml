@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "qa-agent"
 version = "0.1.0"
-description = "Autonomous specification-driven QA agent for the DemoBank hackathon target"
+description = "Autonomous specification-driven QA agent that tests a web application against its PRD in a real browser"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
