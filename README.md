@@ -1,5 +1,9 @@
 # DemoBank QA Agent
 
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="DemoBank QA Agent runs 41 browser scenarios against a PRD; failing probes become confirmed defects (TRF-006, TRF-008, HIS-007, HIS-009), each re-run and reviewed. Reference run: 47 passed, 4 failed, 3 unverified of 54 requirements.">
+</p>
+
 An autonomous QA agent that reads a product spec, tests a live web application against it in a real browser,
 and reports which requirements pass, which fail, and which it could not verify, with evidence for each.
 
@@ -104,6 +108,7 @@ Open `runs/<timestamp>/report.html`. Run the offline test suite with `uv run pyt
 
 ```text
 .
+├── assets/           README hero image
 ├── agent/            the QA agent (Python, Playwright)
 │   ├── qa_agent/     interpret → probe → verify → verdict → report
 │   ├── eval/         injected-defect evaluation harness
