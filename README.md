@@ -15,7 +15,7 @@ says it should?**
 </p>
 
 ```bash
-uv run qa-agent run --prd ../test-website/PRD.md --url http://localhost:5173
+uv run qa-agent run --prd ../demobank/PRD.md --url http://localhost:5173
 ```
 
 ## Highlights
@@ -85,7 +85,7 @@ The full pipeline, verdict rules and thresholds are in the [agent README](agent/
 TypeSafe API key.
 
 **1. Start the target app** (database, API and frontend), following
-[`test-website/LOCAL_SETUP.md`](test-website/LOCAL_SETUP.md). It ends up on <http://localhost:5173>.
+[`demobank/LOCAL_SETUP.md`](demobank/LOCAL_SETUP.md). It ends up on <http://localhost:5173>.
 
 **2. Set up and run the agent:**
 
@@ -95,7 +95,7 @@ uv sync --extra dev
 uv run playwright install chromium
 cp .env.example .env               # add GEMINI_API_KEY and TYPESAFE_API_KEY
 uv run qa-agent doctor             # checks keys, model access and that the target is reachable
-uv run qa-agent run --prd ../test-website/PRD.md --url http://localhost:5173
+uv run qa-agent run --prd ../demobank/PRD.md --url http://localhost:5173
 ```
 
 Open `runs/<timestamp>/report.html`. Run the offline test suite with `uv run pytest`.
@@ -109,7 +109,7 @@ Open `runs/<timestamp>/report.html`. Run the offline test suite with `uv run pyt
 │   ├── eval/         injected-defect evaluation harness
 │   ├── tests/        offline test suite
 │   └── reports/      exported audit report from the reference run
-└── test-website/     DemoBank, the application under test
+└── demobank/         DemoBank, the application under test
     ├── PRD.md        the specification the agent tests against
     ├── frontend/     React + TypeScript + Vite
     ├── backend/      FastAPI

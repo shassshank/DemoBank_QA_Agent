@@ -10,7 +10,7 @@ transaction records, filters, error states), and reports every requirement as **
 **unverified**, with evidence, plain-language reproduction steps and a cost breakdown.
 
 ```bash
-uv run qa-agent run --prd ../test-website/PRD.md --url https://<target>
+uv run qa-agent run --prd ../demobank/PRD.md --url https://<target>
 ```
 
 Open `runs/<timestamp>/report.html`. An exported report from a full run is in
@@ -214,7 +214,7 @@ cached answer whose token usage was not recorded, is flagged and the total marke
 
 **Requirements:** Python 3.12+, [uv](https://docs.astral.sh/uv/), a Gemini API key, a TypeSafe API key, and the
 target application (its URL, or a local copy per
-[`../test-website/LOCAL_SETUP.md`](../test-website/LOCAL_SETUP.md)).
+[`../demobank/LOCAL_SETUP.md`](../demobank/LOCAL_SETUP.md)).
 
 ```bash
 cd agent
@@ -253,7 +253,7 @@ affected requirements unverified rather than stopping the run.
 | `uv run pytest` | Offline test suite: no network and no live model calls. |
 
 For a repeatable local audit, reset the target's database first (`make reset` in
-`test-website/database`), so leftover records from earlier runs do not affect the results.
+`demobank/database`), so leftover records from earlier runs do not affect the results.
 
 ## Output
 

@@ -1,6 +1,6 @@
 """DEV ONLY: probe the local DemoBank API to build ground truth for the eval set.
 
-Never imported by the agent. Mutates local data; run `make reset` in test-website/database afterwards.
+Never imported by the agent. Mutates local data; run `make reset` in demobank/database afterwards.
 Usage: uv run python eval/probe_api.py [--api http://localhost:8000]
 """
 

@@ -20,7 +20,7 @@ from qa_agent.models import (
     Testability,
 )
 
-PRD = Path(__file__).resolve().parents[2] / "test-website" / "PRD.md"
+PRD = Path(__file__).resolve().parents[2] / "demobank" / "PRD.md"
 
 
 def test_parse_real_prd_sections_and_context():

@@ -20,7 +20,7 @@ else:
     from score import aggregate, model_diff, score_run
 
 ROOT = Path(__file__).resolve().parents[1]
-TARGET = ROOT.parent / 'test-website'
+TARGET = ROOT.parent / 'demobank'
 OUTPUT = ROOT / 'runs/eval'
 # Ground truth names requirement ids from this exact catalogue; a re-interpreted PRD renumbers them.
 CATALOGUE = ROOT / 'eval/catalogue.json'
